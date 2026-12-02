@@ -1,0 +1,45 @@
+# Jetson Orin Nano Super Developer Kit — A/B OTA SD card layout
+#
+# The Jetson Orin Nano Developer Kit boots from SD card via the UEFI firmware
+# stored on the module's eMMC.  UEFI scans bootable partitions for
+# /boot/extlinux/extlinux.conf.
+#
+# p1  /boot       256 MB   FAT32  kernel Image, DTBs, extlinux/extlinux.conf
+# p2  /           8192 MB  ext4   rootfs-a  (active slot, built by BitBake)
+# p3  <none>      8192 MB  ext4   rootfs-b  (standby slot, written by SWUpdate)
+# p4  /pst        3072 MB ext4   persistent instrumentation state (survives A/B)
+# p5  /home       512 MB → grows to fill card on first boot via arches-home-init
+#
+# p5 is mounted at /home so user home directories persist across OTA updates.
+# On first boot arches-home-init.service creates /home/arches because the
+# fresh empty partition hides the in-rootfs skeleton copy.
+#
+# SWUpdate writes the new rootfs to the inactive slot (p2 or p3) and
+# updates /boot/extlinux/extlinux.conf root= to the new slot's PARTUUID.
+# On the next reboot the updated slot becomes active.
+#
+# The SD card is /dev/mmcblk1 on the Jetson Orin Nano devkit
+# (eMMC is /dev/mmcblk0 and is reserved for UEFI firmware).
+
+part /boot --source bootimg-partition --ondisk mmcblk1 --fstype=vfat --label boot --active --align 4096 --fixed-size 256M
+
+part / --source rootfs --ondisk mmcblk1 --fstype=ext4 --label rootfs-a --align 4096 --fixed-size 8192M
+
+part --source empty --ondisk mmcblk1 --fstype=ext4 --label rootfs-b --align 4096 --fixed-size 8192M
+
+# p4  /pst  — persistent instrumentation state. MUST precede /home: the home
+# partition is grown to 100%% of the media on first boot (arches-home-init),
+# which is only safe while it is the LAST partition.
+#
+# 3072 MB is sized from the hard per-consumer budgets in
+# Arches-Instrumentation/descriptors/resource-profile-*.yaml -- spool 128 MB,
+# logs 256 MB, OTA staging 1024 MB, backups 512 MB = 1920 MB -- plus the
+# headroom REQ 6 requires so spool, logs and OTA staging "can never fill the
+# partition and wedge the device". It sits outside both rootfs slots so it
+# survives an A/B update, which is the whole point: /pst is what the device
+# remembers across a reflash.
+part /pst --source empty --ondisk mmcblk1 --fstype=ext4 --label pst --align 4096 --fixed-size 3072M
+
+# p5 is created at 512 MB here so the .wic image stays small.
+# arches-home-init.service expands it to fill the actual card on first boot.
+part /home --source empty --ondisk mmcblk1 --fstype=ext4 --label home --align 4096 --fixed-size 512M
