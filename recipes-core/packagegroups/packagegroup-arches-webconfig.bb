@@ -7,11 +7,12 @@ Arches-Configuration/Feature.md for the full page-by-page feature inventory \
 this package group exists to back."
 LICENSE = "MIT"
 
+PACKAGE_ARCH = "${MACHINE_ARCH}"
+
 inherit packagegroup
 
 # Depends on packages whose RPM output names are dynamically renamed /
 # machine-specific, so it cannot be shared as an allarch package.
-PACKAGE_ARCH = "${MACHINE_ARCH}"
 
 RDEPENDS:${PN} = " \
     webconfigd \

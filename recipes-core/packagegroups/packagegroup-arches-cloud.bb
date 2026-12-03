@@ -3,11 +3,12 @@ DESCRIPTION = "Transport and trust material for the device-to-HQ link: gRPC over
 WireGuard tunnel, with TLS trust anchors."
 LICENSE = "MIT"
 
+PACKAGE_ARCH = "${MACHINE_ARCH}"
+
 inherit packagegroup
 
 # This group depends on packages whose RPM output names are dynamically
 # renamed, so it cannot be shared as an allarch package.
-PACKAGE_ARCH = "${MACHINE_ARCH}"
 
 # MQTT was removed here (Task.md D-15). This group used to pull mosquitto,
 # paho-mqtt-c and paho-mqtt-cpp and describe itself as "MQTT clients and TLS
