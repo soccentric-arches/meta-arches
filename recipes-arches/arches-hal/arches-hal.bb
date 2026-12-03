@@ -6,10 +6,10 @@ HOMEPAGE = "https://github.com/soccentric-arches/Arches-HAL"
 LICENSE = "MIT"
 LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda2f7b4f302"
 
-SRC_URI = "git://github.com/soccentric-arches/Arches-HAL.git;protocol=https;branch=develop"
+SRC_URI = "git://github.com/soccentric-arches/Arches-HAL.git;protocol=https;branch=master"
 # Pinned rather than AUTOREV, for the same reason instrumentation.bb is: an
 # image with an OTA story must be reproducible from a tag (Task.md D-13).
-SRCREV = "e1f7e711380d32fad54bbb5198ed3b58b2c17b3a"
+SRCREV = "6d227cbb4739565274315de8d0a89f0f1302fb00"
 PV = "1.0+git${SRCPV}"
 S = "${WORKDIR}/git"
 

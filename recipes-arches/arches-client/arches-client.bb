@@ -9,11 +9,11 @@ LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda
 # Arches-Client's CMakeLists consumes Arches-HAL as ${CMAKE_SOURCE_DIR}/../Arches-HAL,
 # so the pinned HAL is fetched next to the client (same revision as arches-hal.bb).
 SRC_URI = " \
-    git://github.com/soccentric-arches/Arches-Client.git;protocol=https;branch=develop;name=client;destsuffix=git \
-    git://github.com/soccentric-arches/Arches-HAL.git;protocol=https;branch=develop;name=hal;destsuffix=Arches-HAL \
+    git://github.com/soccentric-arches/Arches-Client.git;protocol=https;branch=master;name=client;destsuffix=git \
+    git://github.com/soccentric-arches/Arches-HAL.git;protocol=https;branch=master;name=hal;destsuffix=Arches-HAL \
 "
-SRCREV_client = "8814133df9f42728297f21f113bf68576870a196"
-SRCREV_hal = "e1f7e711380d32fad54bbb5198ed3b58b2c17b3a"
+SRCREV_client = "aa25c545286ec3d5532669cc5c3b5af94695fa02"
+SRCREV_hal = "6d227cbb4739565274315de8d0a89f0f1302fb00"
 SRCREV_FORMAT = "client_hal"
 PV = "1.0+git${SRCPV}"
 S = "${WORKDIR}/git"
