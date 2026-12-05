@@ -7,7 +7,7 @@ LICENSE = "CLOSED"
 # openssh-client and copies the host's SSH keys (docker/esdk/ssh/, gitignored)
 # so the self-contained eSDK installer can fetch the source during build-system
 # preparation.
-SRC_URI = "git://git@github.com/soccentric-arches/Arches-HAL.git;protocol=ssh;branch=master"
+SRC_URI = "git://github.com/soccentric-arches/Arches-HAL.git;protocol=https;branch=master"
 
 # Tracks the tip of develop. Not reproducible build-to-build — pin SRCREV to
 # a specific commit once develop stabilizes.
