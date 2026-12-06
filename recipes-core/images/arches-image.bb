@@ -34,7 +34,8 @@ IMAGE_INSTALL:append = " \
 # Packaging it for the device image would be wrong, not merely unnecessary.
 # See Task.md D-10/D-11.
 IMAGE_INSTALL:append = " \
-    ${@bb.utils.contains('ARCHES_IVV', '1', 'arches-hal arches-client', '', d)} \
+    arches-hal \
+    ${@bb.utils.contains('ARCHES_IVV', '1', 'arches-client', '', d)} \
 "
 
 # OTA via SWUpdate — A/B rootfs slot switching, web UI on :8080
