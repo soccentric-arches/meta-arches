@@ -11,7 +11,7 @@
 # layer's files/, so there is no risk of a stale duplicate drifting from the
 # data the engine and its tests actually load.
 
-SUMMARY = "SoCcentric WebConfig — Arches board manifest"
+SUMMARY = "SOCCENTRIC WebConfig — Arches board manifest"
 LICENSE = "AGPL-3.0-only"
 LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/AGPL-3.0-only;md5=73f1eb20517c55bf9493b7dd6e480788"
 

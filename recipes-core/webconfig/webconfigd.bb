@@ -6,7 +6,7 @@
 # the one product layer this image build includes, so there is no reason to
 # carry a second layer just for these four recipes. The Rust source, vendored
 # crates, frontend, schemas, and board manifest are still owned by
-# Arches-Configuration (SoCcentric global rule: application code lives in its
+# Arches-Configuration (SOCCENTRIC global rule: application code lives in its
 # own repo); only the Yocto packaging lives here, fed by the release tarballs
 # `make release-artifacts` (Arches-Configuration/tools/release-artifacts.sh)
 # produces into that repo's dist/ directory. Re-run that script and copy the
@@ -24,7 +24,7 @@
 # 50-webconfigd.polkit.rules) — polkit's "polkit" DISTRO_FEATURES gate and its
 # rules.d JS engine are enabled in meta-arches's own conf/layer.conf.
 
-SUMMARY = "SoCcentric on-device web configuration daemon"
+SUMMARY = "SOCCENTRIC on-device web configuration daemon"
 DESCRIPTION = "Browser-based device configuration UI for embedded Linux; one Rust daemon, TLS, no database."
 HOMEPAGE = "https://soccentric.example/webconfig"
 LICENSE = "AGPL-3.0-only"

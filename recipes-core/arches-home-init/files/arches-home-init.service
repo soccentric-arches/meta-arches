@@ -1,6 +1,6 @@
 [Unit]
 Description=Arches OS: Initialise /home partition on first boot
-Documentation=https://github.com/SiliconCentric/Arches-OS
+Documentation=https://github.com/soccentric-arches/Arches-OS
 # Must run after /home is mounted from the persistent home partition.
 After=local-fs.target
 Before=getty.target sshd.service
