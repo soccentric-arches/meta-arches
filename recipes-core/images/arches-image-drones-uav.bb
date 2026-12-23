@@ -1,6 +1,6 @@
 SUMMARY = "Arches Drones & UAV image"
 DESCRIPTION = "Arches (NVIDIA Jetson) Drones & UAV image — the complete arches-image base (A/B OTA via SWUpdate, arches-connectivity, gRPC/Protobuf, hardware interface tools, arches user) plus the shared arches-image-common completeness layer (SSH server, debug tools, full command-line + build environment, monitoring, Python toolchain) and Drones & UAV-specific packages."
-LICENSE = "MIT"
+LICENSE = "AGPL-3.0-only"
 
 # Build on the complete Arches base image, then layer the shared completeness
 # set (see arches-image-common.inc), then add only Drones & UAV-specific packages.

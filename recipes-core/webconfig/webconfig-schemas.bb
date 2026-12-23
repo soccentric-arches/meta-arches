@@ -10,7 +10,8 @@
 # endpoint exposes descriptors to the frontend renderer.
 
 SUMMARY = "SoCcentric WebConfig schema files"
-LICENSE = "CLOSED"
+LICENSE = "AGPL-3.0-only"
+LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/AGPL-3.0-only;md5=73f1eb20517c55bf9493b7dd6e480788"
 
 # Schemas shipped by default (mirrors Arches-Configuration's schemas/ dir:
 # the generic app-example plus the real STM32 companion-MCU settings schema

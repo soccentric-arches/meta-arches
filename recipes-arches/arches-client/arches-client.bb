@@ -3,8 +3,8 @@ DESCRIPTION = "Runs on the board under validation: drives hardware through the \
 Arches-HAL C++ API, spools results durably to SQLite, and streams them to \
 Arches-Server. Also serves HalService for the SDK/E2E path."
 HOMEPAGE = "https://github.com/soccentric-arches/Arches-Client"
-LICENSE = "MIT"
-LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda2f7b4f302"
+LICENSE = "AGPL-3.0-only"
+LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/AGPL-3.0-only;md5=73f1eb20517c55bf9493b7dd6e480788"
 
 # Arches-Client's CMakeLists consumes Arches-HAL as ${CMAKE_SOURCE_DIR}/../Arches-HAL,
 # so the pinned HAL is fetched next to the client (same revision as arches-hal.bb).
@@ -12,8 +12,8 @@ SRC_URI = " \
     git://github.com/soccentric-arches/Arches-Client.git;protocol=https;branch=master;name=client;destsuffix=git \
     git://github.com/soccentric-arches/Arches-HAL.git;protocol=https;branch=master;name=hal;destsuffix=Arches-HAL \
 "
-SRCREV_client = "aa25c545286ec3d5532669cc5c3b5af94695fa02"
-SRCREV_hal = "6d227cbb4739565274315de8d0a89f0f1302fb00"
+SRCREV_client = "dc68134b722637daa7e2e9f2bb7c9e896793494b"
+SRCREV_hal = "8616655f5e4e18a32a005d98d9d62838bfa3b398"
 SRCREV_FORMAT = "client_hal"
 PV = "1.0+git${SRCPV}"
 S = "${WORKDIR}/git"

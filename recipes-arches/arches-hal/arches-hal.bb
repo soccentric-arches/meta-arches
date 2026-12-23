@@ -3,13 +3,13 @@ DESCRIPTION = "The C++ hardware abstraction layer for the Jetson target, plus th
 generated protobuf/gRPC contract libraries (hal, hal.common, hal.modules.*) that \
 Arches-Client and Arches-Server consume. Also carries the STM32 co-processor link."
 HOMEPAGE = "https://github.com/soccentric-arches/Arches-HAL"
-LICENSE = "MIT"
-LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda2f7b4f302"
+LICENSE = "AGPL-3.0-only"
+LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/AGPL-3.0-only;md5=73f1eb20517c55bf9493b7dd6e480788"
 
 SRC_URI = "git://github.com/soccentric-arches/Arches-HAL.git;protocol=https;branch=master"
 # Pinned rather than AUTOREV, for the same reason instrumentation.bb is: an
 # image with an OTA story must be reproducible from a tag (Task.md D-13).
-SRCREV = "6d227cbb4739565274315de8d0a89f0f1302fb00"
+SRCREV = "8616655f5e4e18a32a005d98d9d62838bfa3b398"
 PV = "1.0+git${SRCPV}"
 S = "${WORKDIR}/git"
 

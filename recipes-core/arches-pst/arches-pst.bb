@@ -3,8 +3,8 @@ DESCRIPTION = "Installs the pst.mount unit and the tmpfiles.d fragment that crea
 /pst's subdirectories with the ownership Arches-Instrumentation's daemons expect. \
 Separate from the instrumentation recipe because the partition, its label and its \
 mount are properties of the image, not of the suite."
-LICENSE = "MIT"
-LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda2f7b4f302"
+LICENSE = "AGPL-3.0-only"
+LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/AGPL-3.0-only;md5=73f1eb20517c55bf9493b7dd6e480788"
 
 SRC_URI = "file://pst.mount \
            file://pst.conf"

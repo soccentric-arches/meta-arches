@@ -1,7 +1,8 @@
 SUMMARY = "Arches HAL/gRPC middleware"
 DESCRIPTION = "Hardware abstraction layer and gRPC middleware service consumed by the \
 Arches Client and Configuration applications"
-LICENSE = "CLOSED"
+LICENSE = "AGPL-3.0-only"
+LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/AGPL-3.0-only;md5=73f1eb20517c55bf9493b7dd6e480788"
 
 # Private repo — fetched over SSH. The eSDK Docker image installs
 # openssh-client and copies the host's SSH keys (docker/esdk/ssh/, gitignored)

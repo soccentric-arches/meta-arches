@@ -1,6 +1,6 @@
 SUMMARY = "Arches Defense & Secure Systems image"
 DESCRIPTION = "Arches (NVIDIA Jetson) Defense & Secure Systems image — the complete arches-image base (A/B OTA via SWUpdate, arches-connectivity, gRPC/Protobuf, hardware interface tools, arches user) plus the shared arches-image-common completeness layer (SSH server, debug tools, full command-line + build environment, monitoring, Python toolchain) and Defense & Secure Systems-specific packages."
-LICENSE = "MIT"
+LICENSE = "AGPL-3.0-only"
 
 # Build on the complete Arches base image, then layer the shared completeness
 # set (see arches-image-common.inc), then add only Defense & Secure Systems-specific packages.

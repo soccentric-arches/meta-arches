@@ -8,8 +8,8 @@ is SWUpdate (arches-swupdate-config), not RAUC, and no meta-rauc layer is \
 included in this build. This package installs /usr/bin/rauc implementing \
 just the four subcommands the daemon actually calls, backed by the real \
 SWUpdate/extlinux slot state, so the Updates page reflects reality."
-LICENSE = "MIT"
-LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda2f7b4f302"
+LICENSE = "AGPL-3.0-only"
+LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/AGPL-3.0-only;md5=73f1eb20517c55bf9493b7dd6e480788"
 
 SRC_URI = "file://rauc"
 

@@ -1,6 +1,6 @@
 SUMMARY = "Arches SDK validation and development target support"
 DESCRIPTION = "Target development headers, test runner, profiling and debugging support exported by the Arches SDK"
-LICENSE = "MIT"
+LICENSE = "AGPL-3.0-only"
 
 inherit packagegroup
 

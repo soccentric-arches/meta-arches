@@ -5,7 +5,7 @@ board manifest, plus the system services WebConfig manages or shells out to \
 CAN, and the RAUC-CLI-compatible A/B slot status/confirm shim). See \
 Arches-Configuration/Feature.md for the full page-by-page feature inventory \
 this package group exists to back."
-LICENSE = "MIT"
+LICENSE = "AGPL-3.0-only"
 
 PACKAGE_ARCH = "${MACHINE_ARCH}"
 

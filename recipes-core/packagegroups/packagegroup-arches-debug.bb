@@ -1,6 +1,6 @@
 SUMMARY = "Arches validation and diagnostic tools"
 DESCRIPTION = "Target-side tools for SDK validation, profiling, debugging, and hardware diagnostics"
-LICENSE = "MIT"
+LICENSE = "AGPL-3.0-only"
 
 inherit packagegroup
 

@@ -14,7 +14,8 @@
 
 SUMMARY = "SoCcentric WebConfig frontend static assets"
 DESCRIPTION = "Vanilla-JS, no-build frontend for the on-device WebConfig UI."
-LICENSE = "CLOSED"
+LICENSE = "AGPL-3.0-only"
+LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/AGPL-3.0-only;md5=73f1eb20517c55bf9493b7dd6e480788"
 
 PV = "0.1.0"
 

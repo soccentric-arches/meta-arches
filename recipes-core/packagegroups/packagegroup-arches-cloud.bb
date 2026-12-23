@@ -1,7 +1,7 @@
 SUMMARY = "Arches cloud connectivity runtime"
 DESCRIPTION = "Transport and trust material for the device-to-HQ link: gRPC over a \
 WireGuard tunnel, with TLS trust anchors."
-LICENSE = "MIT"
+LICENSE = "AGPL-3.0-only"
 
 PACKAGE_ARCH = "${MACHINE_ARCH}"
 

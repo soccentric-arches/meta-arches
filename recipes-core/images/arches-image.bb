@@ -1,6 +1,6 @@
 DESCRIPTION = "Arches OS image for NVIDIA Jetson Orin Nano Super Developer Kit"
 SUMMARY     = "Full-featured embedded Linux image with A/B OTA, gRPC, and hardware interface tools"
-LICENSE     = "MIT"
+LICENSE     = "AGPL-3.0-only"
 
 require recipes-core/images/core-image-base.bb
 

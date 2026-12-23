@@ -1,6 +1,6 @@
 SUMMARY = "Arches OS production image"
 DESCRIPTION = "Arches platform base with HAL, WebConfig and Instrumentation. No validation client."
-LICENSE = "MIT"
+LICENSE = "AGPL-3.0-only"
 
 # Overrides the kas local.conf flags for this image only.
 ARCHES_IVV = "0"

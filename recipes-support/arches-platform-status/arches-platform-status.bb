@@ -8,8 +8,8 @@ read; this recipe is what makes it a real read on Arches images. Content is \
 derived from the same ARCHES_SECURE_BOOT / ARCHES_SWUPDATE_PUBLIC_KEY \
 variables arches-image.bb already uses to install the SWUpdate verification \
 key (kas/common.yaml, per-deployment override)."
-LICENSE = "MIT"
-LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda2f7b4f302"
+LICENSE = "AGPL-3.0-only"
+LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/AGPL-3.0-only;md5=73f1eb20517c55bf9493b7dd6e480788"
 
 # openssl-native for the SHA-256 fingerprint computed below (build-host tool
 # only — the target image already ships openssl via arches-image-common.inc

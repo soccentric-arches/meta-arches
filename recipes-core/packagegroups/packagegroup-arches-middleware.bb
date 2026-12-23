@@ -1,6 +1,6 @@
 SUMMARY = "Arches middleware runtime"
 DESCRIPTION = "IPC, RPC, serialization, TLS, and media middleware used by Arches applications"
-LICENSE = "MIT"
+LICENSE = "AGPL-3.0-only"
 
 PACKAGE_ARCH = "${MACHINE_ARCH}"
 
