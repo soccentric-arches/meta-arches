@@ -1,18 +1,21 @@
 # meta-arches
 
-Yocto layer for **Arches** (NVIDIA Jetson), part of the open-source Arches platform from [SOCCENTRIC](https://soccentric.com).
+## Overview
 
-It is used by [Arches-OS](https://github.com/soccentric-arches/Arches-OS), which holds the kas configuration that builds a full image.
+meta-arches is the Yocto layer for Arches on NVIDIA Jetson, holding recipes, image definitions, partition layouts and OTA configuration. It is consumed by a BitBake build.
 
-## Contributing
+## How it fits
 
-Open pull requests against `develop`. See the [contributing guide](https://github.com/soccentric-arches/.github/blob/main/CONTRIBUTING.md).
+![How meta-arches fits in](docs/diagrams/system.drawio.svg)
+
+Arches-OS includes this layer. Its recipes build Arches-HAL, Arches-Client and Arches-Instrumentation, and package Arches-Configuration from release tarballs.
+
+## Getting started
+
+See [Getting started](docs/getting-started.md).
+
+More detail: [Overview](docs/overview.md).
 
 ## License
 
-Dual licensed.
-
-- **AGPL-3.0-only:** free for personal use, education, research and prototyping. You can also ship it if you publish your source as the [AGPL](LICENSE) requires.
-- **Production license:** for products that keep their source closed, contact info@soccentric.com.
-
-Third-party code in this repository keeps its own license.
+Dual licensed: AGPL-3.0-only (see [LICENSE](LICENSE)), or a production license for closed-source products (contact info@soccentric.com). Third-party code keeps its own license.
